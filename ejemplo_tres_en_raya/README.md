@@ -1,6 +1,6 @@
 # Tres en raya
 
-Un juego completo con componentes, props y estado en el componente superior. Va con el módulo 15 y es el punto de partida de «Opcional - Redux Toolkit».
+Un juego completo con componentes, props y estado en el componente superior. Va con el módulo 17 y es el punto de partida de «Opcional - Redux Toolkit».
 
 ## Cómo ejecutarlo
 

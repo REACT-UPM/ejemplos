@@ -1,6 +1,6 @@
 # ErrorBoundary con react-error-boundary
 
-Qué ve el usuario cuando un componente falla al pintarse, con `ErrorBoundary` y sin él. Va con el módulo 16.
+Qué ve el usuario cuando un componente falla al pintarse, con `ErrorBoundary` y sin él. Va con el módulo 13.
 
 ## Cómo ejecutarlo
 

@@ -30,27 +30,30 @@ Requiere Node 22.22 o superior de la versión 22, o Node 24 o superior.
 | 06 | `props` | Props, `children` y composición |
 | 07 | `typescript` | El mismo componente con y sin tipos |
 | 08 | `estado` | `useState`, estado en el componente superior y reglas de los hooks |
-| 08 y 12 | `clases` | Los mismos componentes con clases |
-| 09 | `listas` | Listas y `key` |
+| 08 y 14 | `clases` | Los mismos componentes con clases |
+| 09 | `listas` | Listas y `key`: pintar, añadir, modificar, borrar, filtrar y ordenar |
 | 10 | `formularios` | Acciones de React 19 y componentes controlados |
-| 12 | `useref` | Usos correctos de `useRef` y uno incorrecto |
-| 12 | `useeffect` | Efectos y limpieza |
-| 14 | `custom-hooks` | En `basicos`, `useToggle` y `useFetch`. Fuera, `useContador`, `useDebounce`, `useLocalStorage` y un `useFetch` que cancela la petición |
-| 14 | `librerias-hooks` | `usehooks-ts` y React Hook Form |
-| 15 | `rutas/rutas-protegidas` | Rutas que piden sesión y rutas que piden un rol |
-| 16 | `errores-y-suspense` | `Suspense` con `lazy` y un `ErrorBoundary` escrito a mano |
-| 17 | `carga-datos` | De `useEffect` a React Query |
-| 18 | `optimizacion` | `memo`, `useMemo`, estado más abajo y paginación |
-| 18 | `rutas/rutas-lazy` | Páginas que se descargan al entrar en ellas |
-| 19 | `seguridad` | XSS, CORS y por qué no basta con ocultar un botón |
+| 12 | `depurar` | Cuatro ejemplos con un fallo que hay que localizar. El síntoma está en el comentario de cada uno |
+| 13 | `errores` | `try/catch`, validación, `fetch` con 404, 500 y sin red, reintentar, y qué captura un error boundary |
+| 14 | `useref` | Usos correctos de `useRef` y uno incorrecto |
+| 14 | `useeffect` | Efectos y limpieza |
+| 16 | `custom-hooks` | En `basicos`, `useToggle` y `useFetch`. Fuera, `useContador`, `useDebounce`, `useLocalStorage` y un `useFetch` que cancela la petición |
+| 16 | `librerias-hooks` | `usehooks-ts` y React Hook Form |
+| 17 | `rutas/rutas-protegidas` | Rutas que piden sesión y rutas que piden un rol |
+| 18 | `errores-y-suspense` | `Suspense` con `lazy` y un `ErrorBoundary` escrito a mano |
+| 18 | `carga-datos` | De `useEffect` a React Query |
+| 19 | `optimizacion` | `memo`, `useMemo`, estado más abajo y paginación |
+| 19 | `rutas/rutas-lazy` | Páginas que se descargan al entrar en ellas |
+| 20 | `seguridad` | XSS, CORS y por qué no basta con ocultar un botón |
 | | `preguntas-de-examen` | Para pensar qué se verá antes de ejecutarlo |
 
-Hay ejemplos que fallan a propósito: los que llevan `Roto` en el nombre, `Car2`, `UseRefBadExample`, los de la carpeta `mal` y `CargaDatosUseSinCache`, que repite peticiones sin parar. No lo dejes abierto.
+Hay ejemplos que fallan a propósito: los que llevan `Roto` en el nombre, `Car2`, `UseRefBadExample`, la primera lista de `FalloKeyIndice`, todos los de `depurar`, los de la carpeta `mal` y `CargaDatosUseSinCache`, que repite peticiones sin parar. No lo dejes abierto.
 
 `npm run lint` también da avisos en el código de los ejemplos.
 
 ## Ejemplos que necesitan algo más
 
+- **Errores** (`src/errores`): los 404 y 500 los da el propio servidor de Vite (`src/errores/servidorDePruebas.js`, añadido en `vite.config.js`). Funcionan sin conexión.
 - **CORS** (`src/seguridad/cors`): arranca antes su servidor en otro terminal con `node src/seguridad/cors/servidor.js`.
 - **React Query** (`src/carga-datos`): importa `AppReactQuery.jsx`, que añade el `QueryClientProvider`.
 - **TypeScript** (`src/typescript`): `npx tsc -p .` enseña los errores de tipos que Vite no comprueba.

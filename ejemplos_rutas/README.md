@@ -1,6 +1,6 @@
 # Ejemplos de rutas
 
-Cuatro proyectos independientes con React Router. Van con el módulo 15, en este orden:
+Cuatro proyectos independientes con React Router. Van con el módulo 17, en este orden:
 
 | Carpeta | Qué enseña | Qué probar |
 | --- | --- | --- |
