@@ -4,7 +4,7 @@ Una aplicación pequeña de React con su servidor y, aparte, la web de un atacan
 Son seis casos. En cada uno está la versión que falla y la que lo corrige, para
 probar las dos y comparar el código.
 
-Es la práctica de la presentación «20 Seguridad en aplicaciones web».
+Es la práctica de la presentación «21 Seguridad en aplicaciones web».
 
 > Todo funciona en tu ordenador, con usuarios, claves y datos inventados. Estos
 > ataques solo se prueban aquí o en aplicaciones tuyas. Hacerlo en la web de otra

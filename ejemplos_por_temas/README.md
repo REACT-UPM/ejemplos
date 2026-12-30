@@ -42,9 +42,10 @@ Requiere Node 22.22 o superior de la versión 22, o Node 24 o superior.
 | 17 | `rutas/rutas-protegidas` | Rutas que piden sesión y rutas que piden un rol |
 | 18 | `errores-y-suspense` | `Suspense` con `lazy` y un `ErrorBoundary` escrito a mano |
 | 18 | `carga-datos` | De `useEffect` a React Query |
-| 19 | `optimizacion` | `memo`, `useMemo`, estado más abajo y paginación |
-| 19 | `rutas/rutas-lazy` | Páginas que se descargan al entrar en ellas |
-| 20 | `seguridad` | XSS, CORS y por qué no basta con ocultar un botón |
+| 18 | `escribir-datos` | Crear y borrar: con `fetch`, con `useMutation` y con una actualización optimista |
+| 20 | `optimizacion` | La misma página lenta y rápida para medirla con Lighthouse (`web-vitals`), `memo`, `useMemo`, estado más abajo y paginación |
+| 20 | `rutas/rutas-lazy` | Páginas que se descargan al entrar en ellas |
+| 21 | `seguridad` | XSS, CORS y por qué no basta con ocultar un botón |
 | | `preguntas-de-examen` | Para pensar qué se verá antes de ejecutarlo |
 
 Hay ejemplos que fallan a propósito: los que llevan `Roto` en el nombre, `Car2`, `UseRefBadExample`, la primera lista de `FalloKeyIndice`, todos los de `depurar`, los de la carpeta `mal` y `CargaDatosUseSinCache`, que repite peticiones sin parar. No lo dejes abierto.
@@ -54,6 +55,8 @@ Hay ejemplos que fallan a propósito: los que llevan `Roto` en el nombre, `Car2`
 ## Ejemplos que necesitan algo más
 
 - **Errores** (`src/errores`): los 404 y 500 los da el propio servidor de Vite (`src/errores/servidorDePruebas.js`, añadido en `vite.config.js`). Funcionan sin conexión.
+- **Escribir datos** (`src/escribir-datos`): también los guarda el servidor de Vite (`servidorDeLecturas.js`), en memoria. Al reiniciar `npm run dev` vuelven a estar los del principio.
+- **Web Vitals** (`src/optimizacion/web-vitals`): para medir con Lighthouse, `npm run build` y `npm run preview`. Con `npm run dev` salen peores notas, porque el código va sin compactar.
 - **CORS** (`src/seguridad/cors`): arranca antes su servidor en otro terminal con `node src/seguridad/cors/servidor.js`.
 - **React Query** (`src/carga-datos`): importa `AppReactQuery.jsx`, que añade el `QueryClientProvider`.
 - **TypeScript** (`src/typescript`): `npx tsc -p .` enseña los errores de tipos que Vite no comprueba.

@@ -1,0 +1,8 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+# Lo que genera Playwright al ejecutar los tests
+test-results
+playwright-report

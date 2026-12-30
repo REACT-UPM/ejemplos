@@ -1,7 +1,7 @@
 # ejemplo_llamada_IA_con_y_sin_server
 App de ejemplo con llamada a un proveedor de IA usando y sin usar un servidor
 
-Enseña por qué la clave de la IA no puede estar en el navegador. Va con el módulo 20.
+Enseña por qué la clave de la IA no puede estar en el navegador. Va con el módulo 21.
 
 - `CLIENTE`: la aplicación de React, con dos versiones del mismo componente.
 - `SERVER`: el servidor intermedio que guarda la clave.

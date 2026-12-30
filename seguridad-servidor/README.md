@@ -1,6 +1,6 @@
 # Ejemplos de seguridad en el servidor
 
-Cuatro programas cortos e independientes. `jwt` y `proxy` son del módulo 20, «Seguridad en aplicaciones web»; `contrasenas` e `ids`, de la presentación «Complemento - Seguridad en el servidor». No necesitan base de datos ni la aplicación de React.
+Cuatro programas cortos e independientes. `jwt` y `proxy` son del módulo 21, «Seguridad en aplicaciones web»; `contrasenas` e `ids`, de la presentación «Complemento - Seguridad en el servidor». No necesitan base de datos ni la aplicación de React.
 
 ```
 npm install

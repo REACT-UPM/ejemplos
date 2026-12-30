@@ -95,7 +95,7 @@ import App from './componentes/SaludoSimple.jsx'
 // import App from './custom-hooks/App.jsx'
 // import App from './librerias-hooks/App.jsx'
 
-// Rutas (17 y 19)
+// Rutas (17 y 20)
 // import App from './rutas/rutas-protegidas/App.jsx'
 // import App from './rutas/rutas-lazy/App.jsx'
 
@@ -109,13 +109,20 @@ import App from './componentes/SaludoSimple.jsx'
 // import App from './carga-datos/CargaDatosUseConCache.jsx'
 // import App from './carga-datos/AppReactQuery.jsx'
 
-// Optimización (19)
+// Escribir datos (18)
+// import App from './escribir-datos/1-ConFetch.jsx'
+// import App from './escribir-datos/2-ConTanStack.jsx'
+// import App from './escribir-datos/3-Optimista.jsx'
+
+// Optimización (20)
+// import App from './optimizacion/web-vitals/PaginaLenta.jsx'
+// import App from './optimizacion/web-vitals/PaginaRapida.jsx'
 // import App from './optimizacion/optimizacion-renders/App.jsx'
 // import App from './optimizacion/UseMemo/ExampleNoUseMemo.jsx'
 // import App from './optimizacion/UseMemo/ExampleUseMemo.jsx'
 // import App from './optimizacion/paginacion/App.jsx'
 
-// Seguridad (20)
+// Seguridad (21)
 // import App from './seguridad/xss/App.jsx'
 // import App from './seguridad/cors/App.jsx'
 // import App from './seguridad/BotonAutorizacion.jsx'
