@@ -1,0 +1,6 @@
+node_modules
+dist
+
+# Las claves no se suben. Lo que se sube es .env.example
+.env
+*.local
